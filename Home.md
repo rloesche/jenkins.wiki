@@ -11,7 +11,7 @@ Install Jenkins master and agents from scratch without manual intervention
 In JCASC define
 * admin Credential in order to avoid grabbing it from the secrets dir. With this credential you can log in
 * define nodes that you want to have.
-* define jobs you want to run at startup
+* define jobs you want to create at startup
 
 As system property define that you don't want the basic setup
 
