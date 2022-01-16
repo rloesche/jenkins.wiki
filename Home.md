@@ -1,8 +1,7 @@
 # Automate Jenkins Installation on Windows
 
 ## Plan
-Install Jenkins master and agents from scratch without manual intervention 
-
+Install Jenkins master and agents from scratch without manual intervention on your local machine. 
 
 ## Install Master
 1. Download Jenkins war
